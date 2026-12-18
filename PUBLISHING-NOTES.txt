@@ -1,0 +1,11 @@
+45 Degree – The Furniture Store
+
+This folder contains the prepared static website. Upload the entire folder to a static hosting service. The homepage file is index.html.
+
+Before connecting a custom domain, purchase 45degree.pk through a parent/guardian or authorized adult, then configure the domain in your hosting account and enable HTTPS. After the domain is live, add its canonical URL and create/submit sitemap.xml in Google Search Console.
+
+The public product manager was removed because the original version stored edits only in each visitor’s browser and was not a secure shared product system. The products section is ready for genuine product photos and descriptions to be added to the site.
+
+Contact links configured: phone 0331 2777017; WhatsApp +92 331 2777017; email 45furniturestore45@gmail.com.
+
+No domain has been purchased yet, so no canonical domain or sitemap URL has been hard-coded.
